@@ -5,7 +5,7 @@
 ## Gestion des Risques
 
 - [Méthode de Gestion des risques](https://mmdfrance.fr/methode-de-gestion-des-risques/) mars 2019 <img src="https://img.shields.io/badge/dec2019-8A2BE2">
-- [M2-Miage SMSI / analyse de risque](damien.ploix.free.fr/SSI/M2 SSI 02 SMSI.pdf) un document qui détaille l'analyse de risque au travers la méthode MEHARI
+- [M2-Miage SMSI / analyse de risque](https://damien.ploix.free.fr/SSI/M2 SSI 02 SMSI.pdf) un document qui détaille l'analyse de risque au travers la méthode MEHARI
 
 ## ScrumMaster
 
