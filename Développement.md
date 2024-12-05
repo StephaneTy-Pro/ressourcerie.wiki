@@ -5,4 +5,4 @@
     - [spiderfire](https://github.com/Redfire75369/spiderfire): JavaScript Runtime built with Mozilla's SpiderMonkey Engine <img src="https://img.shields.io/badge/16mar2024-8A2BE2">
 
 - Sécurité
-  [failles](https://www.vaadata.com/blog/fr/failles-xss-principes-types-dattaques-exploitations-et-bonnes-pratiques-securite/): un article très détaillé sur les failles xss  ![o](img.shields.io/badge/16mar2024-8A2BE2)
+  [failles](https://www.vaadata.com/blog/fr/failles-xss-principes-types-dattaques-exploitations-et-bonnes-pratiques-securite/): un article très détaillé sur les failles xss  ![o]("https://img.shields.io/badge/16mar2024-8A2BE2")
