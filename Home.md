@@ -5,3 +5,6 @@ Welcome to the ressourcerie wiki!
 [r](/gestion-de-proket)
 
 **[:arrow_up: Top](#idtop)**<!-- Leave blank line above -->        <!-- LINK TO TOP START -->
+
+blip > [!NOTE]
+> <a name="fn-01" href="#rn-01"><sup>💠1</sup></a>&emsp;Syntax 
