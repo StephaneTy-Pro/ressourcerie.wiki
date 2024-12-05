@@ -17,6 +17,11 @@
 ### Tools
 - [UN EXEMPLE DE CHECKLIST POUR SCRUM MASTERS](https://scrummasterchecklist.org/pdf/ScrumMaster_Checklist_fr.pdf) <img src="https://img.shields.io/badge/dec2020-8A2BE2">
 
+## TechLead
+
+### Articles
+-[Digital Transformation](https://boagworld.com/digital-strategy/digital-transformation/
+) Transformation digitale les 6 questions à se poser <img src="https://img.shields.io/badge/may2018-8A2BE2">
 
 ## Cynefin
 [Gestion de projet / Méthodologies appliquées](https://pressbooks.pub/methodes/chapter/choix-de-la-methode-de-gestion-de-projet/)Utiliser le framework Cynefin pour déterminer le meilleur modèle de gestion de projet <img src="https://img.shields.io/badge/dec2024-8A2BE2">
