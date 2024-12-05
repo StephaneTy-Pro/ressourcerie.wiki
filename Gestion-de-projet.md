@@ -8,6 +8,8 @@
 - [The Definitive Guide to Scrum: The Rules of the Game](https://www.scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-US.pdf#zoom=100) <img src="https://img.shields.io/badge/dec2020-8A2BE2"> le même en anglais
 - [Scrum Guide 2020 : les nouveautés](https://www.qualitystreet.fr/2020/11/18/scrum-guide-2020-les-nouveautes/) <img src="https://img.shields.io/badge/dec2020-8A2BE2"> par jean claude Grosjean
 
+### Canevas
+- [The Meeting Facilitator Canvas](http://masterfacilitator.com/wp-content/uploads/2016/12/The-Meeting-Facilitator-Canvas.pdf), un canevas pour préparer une réunion
 ### Tools
 - [UN EXEMPLE DE CHECKLIST POUR SCRUM MASTERS](https://scrummasterchecklist.org/pdf/ScrumMaster_Checklist_fr.pdf) <img src="https://img.shields.io/badge/dec2020-8A2BE2">
 
