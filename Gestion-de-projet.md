@@ -2,6 +2,9 @@
 
 [Pourquoi un projet échoue](https://calleam.com/WTPF/?page_id=2338) Au travers de cette analyse l'université de columbia nous livre les 101 causes probables d'échec d'un projet <img src="https://img.shields.io/badge/nov2024-8A2BE2">
 
+## Gestion des Risques
+[Méthode de Gestion des risques](https://mmdfrance.fr/methode-de-gestion-des-risques/) mars 2019 <img src="https://img.shields.io/badge/dec2019-8A2BE2">
+
 ## ScrumMaster
 
 - [Le guide de référence de Scrum:Les règles du jeu](https://scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-French.pdf)  <img src="https://img.shields.io/badge/dec2020-8A2BE2"> par Ken Schwaber & Jeff Sutherland en français (ed nov2020)
