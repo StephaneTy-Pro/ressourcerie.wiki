@@ -10,6 +10,7 @@
 
 ### Tools (techniques)
 - [SPIDR](https://blogs.itemis.com/en/spidr-five-simple-techniques-for-a-perfectly-split-user-story) SPIDR – five simple techniques for a perfectly split user story <img src="https://img.shields.io/badge/dec2020-8A2BE2">
+- [Faire son tableau Kanban](https://blog.myagilepartner.fr/index.php/2019/03/26/faire-son-tableau-kanban/)
 
 ### Canevas
 - [The Meeting Facilitator Canvas](http://masterfacilitator.com/wp-content/uploads/2016/12/The-Meeting-Facilitator-Canvas.pdf), un canevas pour préparer une réunion
