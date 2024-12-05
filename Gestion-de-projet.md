@@ -5,8 +5,8 @@
 ## ScrumMaster
 
 [Le guide de référence de Scrum:Les règles du jeu](https://scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-French.pdf)  <img src="https://img.shields.io/badge/dec2020-8A2BE2"> par Ken Schwaber & Jeff Sutherland en français (ed nov2020)
-[](https://www.scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-US.pdf#zoom=100) <img src="https://img.shields.io/badge/dec2020-8A2BE2">
-[](https://www.qualitystreet.fr/2020/11/18/scrum-guide-2020-les-nouveautes/) <img src="https://img.shields.io/badge/dec2020-8A2BE2">
+[The Definitive Guide to Scrum: The Rules of the Game](https://www.scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-US.pdf#zoom=100) <img src="https://img.shields.io/badge/dec2020-8A2BE2"> le même en anglais
+[Scrum Guide 2020 : les nouveautés](https://www.qualitystreet.fr/2020/11/18/scrum-guide-2020-les-nouveautes/) <img src="https://img.shields.io/badge/dec2020-8A2BE2"> par jean claude Grosjean
 
 
 ## Cynefin
