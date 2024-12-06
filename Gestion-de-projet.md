@@ -7,6 +7,12 @@
 - [Méthode de Gestion des risques](https://mmdfrance.fr/methode-de-gestion-des-risques/) mars 2019 <img src="https://img.shields.io/badge/dec2019-8A2BE2">
 - [M2-Miage SMSI / analyse de risque](http://damien.ploix.free.fr/SSI/M2%20SSI%2002%20SMSI.pdf) un document qui détaille l'analyse de risque au travers la méthode MEHARI
 
+## Méthode en cascade
+
+### Outils
+-[Project libre](http://www.projectlibre.com/). Bien penser à prendre la version locale (la version hébérgée est payante)
+-[Tutoriel Project Libre](https://vviale.developpez.com/tutoriels/projectlibre/)
+
 ## ScrumMaster
 
 - [Le guide de référence de Scrum:Les règles du jeu](https://scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-French.pdf)  <img src="https://img.shields.io/badge/dec2020-8A2BE2"> par Ken Schwaber & Jeff Sutherland en français (ed nov2020)
