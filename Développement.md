@@ -1,3 +1,6 @@
+- CSS
+  - Semantique
+    - [<article> vs. <section>: How To Choose The Right One](https://www.smashingmagazine.com/2022/07/article-section-elements-accessibility/)<img src="https://img.shields.io/badge/25jul2022-8A2BE2">
 
 - javascript
   [moteur](): des moteur d'execution js alternatif (quickjs, spidermonkey)
