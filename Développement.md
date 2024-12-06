@@ -6,3 +6,10 @@
 
 - Sécurité
   [failles](https://www.vaadata.com/blog/fr/failles-xss-principes-types-dattaques-exploitations-et-bonnes-pratiques-securite/): un article très détaillé sur les failles xss <img src="https://img.shields.io/badge/dec2024-8A2BE2"> 
+
+- SQL
+  [sql.sh](https://sql.sh/) Cours et tutoriels sur le langage SQL<img src="https://img.shields.io/badge/dec2024-8A2BE2">
+
+- Gestion version
+  - Git
+  
