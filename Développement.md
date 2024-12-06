@@ -2,10 +2,14 @@
   - Semantique
     - [\<article\> vs. \<section\>: How To Choose The Right One](https://www.smashingmagazine.com/2022/07/article-section-elements-accessibility/)<img src="https://img.shields.io/badge/25jul2022-8A2BE2">
 
-- javascript
-  [moteur](): des moteur d'execution js alternatif (quickjs, spidermonkey)
+- Javascript
+  - moteur: des moteur d'execution js alternatif (quickjs, spidermonkey)
     - quickjs
     - [spiderfire](https://github.com/Redfire75369/spiderfire): JavaScript Runtime built with Mozilla's SpiderMonkey Engine <img src="https://img.shields.io/badge/16mar2024-8A2BE2">
+
+  - Canvas
+    - [HTML Canvas API Tutorial](https://flaviocopes.com/canvas/) un article très exhaustif sur le canvas <img src="https://img.shields.io/badge/04nov2018-8A2BE2">
+
 
 - Sécurité
   [failles](https://www.vaadata.com/blog/fr/failles-xss-principes-types-dattaques-exploitations-et-bonnes-pratiques-securite/): un article très détaillé sur les failles xss <img src="https://img.shields.io/badge/dec2024-8A2BE2"> 
