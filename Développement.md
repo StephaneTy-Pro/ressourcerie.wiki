@@ -4,6 +4,8 @@
 
    - Best Practice
      - [css-units-best-practices.md](https://gist.github.com/basham/2175a16ab7c60ce8e001)
+     - [The 100% correct way to do CSS breakpoints](https://www.freecodecamp.org/news/the-100-correct-way-to-do-css-breakpoints-88d6a5ba1862)<img src="https://img.shields.io/badge/19nov2016-8A2BE2">
+
 
    - Tools
      - [Selector Explained](https://kittygiraudel.github.io/selectors-explained) un outil qui permet de traduire en anglais un selecteur CSS
