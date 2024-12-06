@@ -1,4 +1,6 @@
 - CSS
+  - Article
+    - [Comprendre le viewport](https://www.alsacreations.com/article/lire/1490-comprendre-le-viewport-dans-le-web-mobile.html) maj 27dec2023
   - Semantique
     - [\<article\> vs. \<section\>: How To Choose The Right One](https://www.smashingmagazine.com/2022/07/article-section-elements-accessibility/)<img src="https://img.shields.io/badge/25jul2022-8A2BE2">
 
