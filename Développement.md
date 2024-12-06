@@ -5,6 +5,7 @@
    - Best Practice
      - [css-units-best-practices.md](https://gist.github.com/basham/2175a16ab7c60ce8e001)<img src="https://img.shields.io/badge/dec2024-8A2BE2">
      - [The 100% correct way to do CSS breakpoints](https://www.freecodecamp.org/news/the-100-correct-way-to-do-css-breakpoints-88d6a5ba1862)<img src="https://img.shields.io/badge/19nov2016-8A2BE2">
+    - [CSS Media Queries: Best Practices](https://gist.github.com/basham/3b24062dfaecaa712a68)<img src="https://img.shields.io/badge/dec2019-8A2BE2">
 
 
    - Tools
