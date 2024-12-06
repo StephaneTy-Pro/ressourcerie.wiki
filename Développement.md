@@ -2,6 +2,9 @@
   - Semantique
     - [\<article\> vs. \<section\>: How To Choose The Right One](https://www.smashingmagazine.com/2022/07/article-section-elements-accessibility/)<img src="https://img.shields.io/badge/25jul2022-8A2BE2">
 
+   - Best Practice
+     - [css-units-best-practices.md](https://gist.github.com/basham/2175a16ab7c60ce8e001)
+
    - Tools
      - [Selector Explained](https://kittygiraudel.github.io/selectors-explained) un outil qui permet de traduire en anglais un selecteur CSS
 
