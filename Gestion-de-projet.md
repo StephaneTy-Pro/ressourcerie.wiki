@@ -18,7 +18,6 @@
 
 - [Le guide de référence de Scrum:Les règles du jeu](https://scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-French.pdf)  <img src="https://img.shields.io/badge/dec2020-8A2BE2"> par Ken Schwaber & Jeff Sutherland en français (ed nov2020)
 - [The Definitive Guide to Scrum: The Rules of the Game](https://www.scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-US.pdf#zoom=100) <img src="https://img.shields.io/badge/dec2020-8A2BE2"> le même en anglais
-
 - [Scrum Guide 2020 : les nouveautés](https://www.qualitystreet.fr/2020/11/18/scrum-guide-2020-les-nouveautes/) <img src="https://img.shields.io/badge/dec2020-8A2BE2"> par jean claude Grosjean
 
 ### Tools (techniques)
@@ -36,10 +35,8 @@
 
 - [Digital Transformation](https://boagworld.com/digital-strategy/digital-transformation/
 ) Transformation digitale les 6 questions à se poser article en anglais d'aout 2017 <img src="https://img.shields.io/badge/may2018-8A2BE2">
-
 - [Reality Driven Development](https://www.brightball.com/articles/reality-driven-development-fixing-project-management-in-software) L'article critique l'application des méthodologies traditionnelles de gestion de projet, telles que le modèle en cascade et Agile, au développement logiciel, en soulignant que ces approches ne tiennent pas compte des spécificités et de la complexité inhérentes au domaine. L'auteur propose une méthode alternative, le "Reality Driven Development", qui met l'accent sur la résolution des problèmes les plus critiques en priorité, reconnaissant la nature imprévisible du développement logiciel. Cette approche suggère que l'ajout de personnel à un projet en retard peut aggraver les délais, en raison de la complexité accrue de la communication et de la coordination. Elle prône également une planification adaptative et une collaboration étroite entre les équipes pour mieux gérer les incertitudes et les changements fréquents dans les projets logiciels.
 Se rapproche de concept : Feature-Driven Development (FDD), ou encore de Lean. Ces approches partagent avec le RDD une focalisation sur la flexibilité, l'efficacité et la réponse aux exigences concrètes des utilisateurs, plutôt que sur l'application rigide de méthodologies standardisées.
-
 - [Derrière l’arbre de la « transformation », la forêt des innovations managériales](https://theconversation.com/derriere-larbre-de-la-transformation-la-foret-des-innovations-manageriales-102241)<img src="https://img.shields.io/badge/may2018-8A2BE2">
 
 ## Cynefin
